@@ -56,6 +56,22 @@
       }
     },
     {
+      "name": "Ordering.API Debugging",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build",
+      "program": "${workspaceFolder}/Services/Ordering/Ordering.API/bin/Debug/net10.0/Ordering.API.dll",
+      "args": [],
+      "cwd": "${workspaceFolder}/Services/Ordering/Ordering.API",
+      "stopAtEntry": false,
+      "env": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "sourceFileMap": {
+        "/Views": "${workspaceFolder}/Views"
+      }
+    },
+    {
       "name": ".NET Core Attach",
       "type": "coreclr",
       "request": "attach"
